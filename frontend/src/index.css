@@ -1,0 +1,9 @@
+body {
+  background-color: #f7f9fc;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input[type="file"] {
+  margin-top: 1rem;
+}

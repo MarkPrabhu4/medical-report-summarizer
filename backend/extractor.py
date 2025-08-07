@@ -1,5 +1,4 @@
-# extractor.py
-import fitz  # PyMuPDF
+import fitz  
 
 def extract_text_from_pdf(file_bytes):
     doc = fitz.open("pdf", file_bytes)
